@@ -30,7 +30,7 @@ Antes de executar o projeto, certifique-se de possuir:
 ## Clonando o projeto
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/Francielefernandes06/ClinicFlow
 cd clinicflow-api
 ```
 
